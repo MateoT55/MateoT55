@@ -29,12 +29,6 @@ Portal de noticias de programación que se actualiza solo todos los días. Junta
 
 `C#` `.NET 10` `Gemini` `GitHub Actions` `GitHub Pages`
 
-### Instagram Unfollowers · [ver online](https://unfollowersinstagram.vercel.app)
-
-Web que te muestra quién no te sigue de vuelta, a partir de los archivos JSON de seguidores y seguidos. Código: [API](https://github.com/MateoT55/UnfollowersInstagram) y [frontend](https://github.com/MateoT55/UnfollowersInstagramFront).
-
-`ASP.NET Core` `JavaScript` `Docker` `Vercel`
-
 ### [Sistema de Apuestas](https://github.com/MateoT55/Trabajo-Final-Apuestas)
 
 Trabajo final hecho durante la tecnicatura: panel de administración de apuestas con arquitectura MVC. Calcula las cuotas según lo apostado en cada opción y la comisión.
